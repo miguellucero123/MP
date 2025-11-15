@@ -1,0 +1,40 @@
+# Ignorar todo en la raíz excepto .gitignore y Portafolio_1Web
+/*
+!/.gitignore
+!/.git
+!/Portafolio_1Web
+
+# Dentro de Portafolio_1Web, ignorar todo excepto archivos web
+Portafolio_1Web/*
+!Portafolio_1Web/.gitignore
+!Portafolio_1Web/*.html
+!Portafolio_1Web/*.md
+!Portafolio_1Web/*.JPG
+!Portafolio_1Web/assets/
+Portafolio_1Web/assets/*
+!Portafolio_1Web/assets/css/
+!Portafolio_1Web/assets/js/
+Portafolio_1Web/assets/css/*
+!Portafolio_1Web/assets/css/*.css
+Portafolio_1Web/assets/js/*
+!Portafolio_1Web/assets/js/*.js
+
+# Excluir específicamente archivos no deseados
+Portafolio_1Web/.venv/
+Portafolio_1Web/*.py
+Portafolio_1Web/*.db
+Portafolio_1Web/*.sql
+Portafolio_1Web/*.ipynb
+Portafolio_1Web/*.bat
+Portafolio_1Web/*.ps1
+Portafolio_1Web/requirements.txt
+Portafolio_1Web/config_email.py.example
+Portafolio_1Web/ACTIVAR_SIN_EMAILS.md
+Portafolio_1Web/CREAR_APP_PASSWORD.md
+Portafolio_1Web/INSTRUCCIONES_EMAIL.md
+Portafolio_1Web/INSTRUCCIONES_GITHUB.md
+Portafolio_1Web/README_DATABASE.md
+Portafolio_1Web/README_EMAIL.md
+Portafolio_1Web/SOLUCION_APP_PASSWORD.md
+Portafolio_1Web/SOLUCION_PUERTO.md
+Portafolio_1Web/SOLUCION_TEMPORAL_EMAIL.md
