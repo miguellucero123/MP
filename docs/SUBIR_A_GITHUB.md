@@ -11,7 +11,8 @@ Tu repositorio local está limpio y listo. Solo contiene los archivos necesarios
 - ✅ `assets/` - CSS y JavaScript
 - ✅ `METGO_3D.JPG` - Imagen
 - ✅ `README.md` - Documentación
-- ✅ `GITHUB_PAGES_SETUP.md` - Instrucciones
+- ✅ `docs/GITHUB_PAGES_SETUP.md` - Instrucciones de Pages
+- ✅ `docs/SUBIR_A_GITHUB.md` - Esta guía
 - ✅ `.gitignore` - Configuración
 
 ## 📋 Pasos para Subir a GitHub
@@ -21,7 +22,7 @@ Tu repositorio local está limpio y listo. Solo contiene los archivos necesarios
 1. Ve a https://github.com
 2. Haz clic en el botón **"+"** (esquina superior derecha) > **"New repository"**
 3. Configura:
-   - **Repository name:** `Portafolio_Web` (o el nombre que prefieras)
+   - **Repository name:** `MP` (o el nombre que prefieras)
    - **Description:** "Portafolio web personal - MetGo3D"
    - **Visibilidad:** Selecciona **Public** (necesario para GitHub Pages gratis)
    - ⚠️ **NO marques** "Initialize this repository with a README"
@@ -34,16 +35,16 @@ Abre PowerShell en esta carpeta y ejecuta estos comandos:
 
 ```powershell
 # Si el repositorio tiene un nombre diferente, actualiza la URL:
-git remote set-url origin https://github.com/miguellucero123/Portafolio_Web.git
+git remote set-url origin https://github.com/miguellucero123/MP.git
 
 # O si necesitas agregar el remoto de nuevo:
-# git remote add origin https://github.com/miguellucero123/Portafolio_Web.git
+# git remote add origin https://github.com/miguellucero123/MP.git
 
 # Verifica la conexión
 git remote -v
 
 # Sube todos los archivos
-git push -u origin master
+git push -u origin main
 ```
 
 **Nota:** Si GitHub te pide autenticación:
@@ -58,7 +59,7 @@ git push -u origin master
 2. Haz clic en **Settings** (Configuración)
 3. En el menú lateral, busca **Pages**
 4. En **Source**:
-   - Branch: `master`
+   - Branch: `main`
    - Folder: `/ (root)`
 5. Haz clic en **Save**
 
@@ -66,16 +67,16 @@ git push -u origin master
 
 Después de 1-2 minutos, tu sitio estará disponible en:
 ```
-https://miguellucero123.github.io/Portafolio_Web/
+https://miguellucero123.github.io/MP/
 ```
 
 ## ✅ Verificación
 
 Una vez configurado, deberías poder acceder a:
-- `https://miguellucero123.github.io/Portafolio_Web/index.html`
-- `https://miguellucero123.github.io/Portafolio_Web/cv.html`
-- `https://miguellucero123.github.io/Portafolio_Web/dashboard_marca_personal.html`
-- `https://miguellucero123.github.io/Portafolio_Web/formulario_contacto.html`
+- `https://miguellucero123.github.io/MP/index.html`
+- `https://miguellucero123.github.io/MP/cv.html`
+- `https://miguellucero123.github.io/MP/dashboard_marca_personal.html`
+- `https://miguellucero123.github.io/MP/formulario_contacto.html`
 
 ## 🔍 Verificar Archivos en el Repositorio
 
