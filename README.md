@@ -1,48 +1,30 @@
-# Portafolio Web - MetGo3D
+# MP — Marca personal
 
-Portafolio web personal que muestra aplicaciones meteorológicas a medida para minería y agricultura.
+Sitio estático de marca personal: portafolio, currículum, dashboard y formulario de contacto.
 
-## 📁 Estructura del Proyecto
+## Estructura
 
-- `index.html` - Página principal del portafolio
-- `cv.html` - Currículum vitae
-- `formulario_contacto.html` - Formulario de contacto
-- `dashboard_marca_personal.html` - Dashboard personal
-- `assets/` - Recursos CSS y JavaScript
+- `index.html` — página principal
+- `cv.html` — currículum
+- `formulario_contacto.html` — formulario de contacto
+- `dashboard_marca_personal.html` — dashboard
+- `assets/` — CSS y JavaScript
+- `METGO_3D.JPG` — imagen de marca
+- `docs/` — guías de publicación y carga a GitHub
+  - [`docs/GITHUB_PAGES_SETUP.md`](docs/GITHUB_PAGES_SETUP.md)
+  - [`docs/SUBIR_A_GITHUB.md`](docs/SUBIR_A_GITHUB.md)
 
-## 🌐 Ver en la Web
+## Ver en local
 
-Este sitio está publicado en GitHub Pages. Para acceder:
+Abre `index.html` en el navegador. No hace falta instalar dependencias.
 
-1. Ve a la configuración del repositorio en GitHub
-2. Navega a **Settings** > **Pages**
-3. Selecciona la rama `master` (o `main`) como fuente
-4. El sitio estará disponible en: `https://miguellucero123.github.io/Portafolio_Web/`
+## Publicación
 
-## 🚀 Configuración Local
+El sitio se publica con GitHub Pages desde la raíz del repositorio. Los pasos están en [`docs/GITHUB_PAGES_SETUP.md`](docs/GITHUB_PAGES_SETUP.md).
 
-Si deseas ejecutar el proyecto localmente:
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/miguellucero123/Portafolio_Web.git
-
-# Navegar al directorio
-cd Portafolio_Web
-
-# Abrir index.html en tu navegador
-```
-
-## 📝 Notas
-
-- Los archivos de configuración sensibles (como `config_email.py`) están excluidos del repositorio por seguridad
-- La base de datos SQLite (`consultas.db`) no se incluye en el repositorio
-
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías
 
 - HTML5
 - CSS3
 - Bootstrap 5
 - JavaScript
-- Python (para funcionalidades del servidor)
-
